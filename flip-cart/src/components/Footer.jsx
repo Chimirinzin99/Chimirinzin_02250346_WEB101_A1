@@ -46,8 +46,8 @@ export default function Footer() {
 
       {/* Bottom bar */}
       <div className="max-w-7xl mx-auto px-6 py-4 flex flex-col md:flex-row items-center justify-between gap-2">
-        <p className="text-gray-500 text-xs">© 2024 Flipkart Clone — WEB101 PA1</p>
-        <p className="text-gray-500 text-xs">Built with Next.js + Tailwind CSS</p>
+        <p className="text-gray-500 text-xs">2026 Flipkart Clone — WEB101 PA1</p>
+        <p className="text-gray-500 text-xs">Built with Next.js </p>
       </div>
 
     </footer>
