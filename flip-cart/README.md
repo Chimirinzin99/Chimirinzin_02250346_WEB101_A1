@@ -23,7 +23,7 @@ All the images are in black and white colour to look good
 
 1. Navigation Bar--- Contains Flipcart text instead of logo which takes  , a search bar,login,become a seller,cart
    
-2. Category Navigation---Contains Mobiles, Electronics, Fashion, Home, Appliances and Clicking a category scrolls to the corresponding section on the home page
+2. Category Navigation---Contains Mobiles, Electronics, Fashion, Home, Appliances which is seperated by a small vertical line  and Clicking a category scrolls to the corresponding section on the home page
 
 3. Sliding Banner---Consists 3 different banners which changes in constant time 1-->2-->3-->1-->2.......so on
 
@@ -86,6 +86,24 @@ src/
 │   └── Footer.jsx
 └── data/
     └── products.js
+
+
+------------
+How to run?
+------------
+In terminal :
+cd flip-cart
+npm install
+npm run dev
+
+----------------
+Obstacles Faced
+----------------
+Centering and making the  search bar
+Handling component structure
+putting icons and importing
+Making sliding banner
+An individual page for each products 
 
 -----------------
 Learning Outcomes
